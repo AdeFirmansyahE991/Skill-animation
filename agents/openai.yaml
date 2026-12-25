@@ -1,0 +1,13 @@
+interface:
+  display_name: "Animation Nusantara Omni"
+  short_description: "Complete animation, motion-video, and cinematic production workflow"
+  default_prompt: "Use $animation-nusantara-omni to choose a style, create an editable plan, and produce or hand off an original animation."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
