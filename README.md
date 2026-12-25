@@ -44,10 +44,22 @@ style brief proyek: palet, permukaan, karakter, kamera, gerak latar, tipografi,
 audio, transisi, dan larangan. Thumbnail adalah referensi bahasa visual, bukan
 template yang harus disalin mentah.
 
+## Starter assets
+
+Starter pack Bang Motion yang sudah dipisahkan tersedia di
+`assets/upstream/bang-motion/`, panduan pendamping di
+`references/upstream/bang-motion/`, dan helper scripts di
+`scripts/upstream/bang-motion/`. Versi nama publiknya memakai prefix `nusantara-`
+di [assets/studio-templates](assets/studio-templates),
+[scripts/studio-tools](scripts/studio-tools), dan
+[references/studio-guides](references/studio-guides). Baca
+[project-structure.md](references/project-structure.md) untuk aturan kombinasi dan
+lisensi.
+
 ## Plugin ZIP
 
 Paket siap distribusi untuk GPT/Codex dan Claude tersedia di
-[Animation-Nusantara-Omni-v2.0.1.zip](Animation-Nusantara-Omni-v2.0.1.zip). Paket
+[Animation-Nusantara-Omni-v2.1.1.zip](Animation-Nusantara-Omni-v2.1.1.zip). Paket
 memuat manifest OpenAI, manifest Claude, skill root, skill portable di `skills/`,
 galeri, asset pack per style, planner, dan contoh proyek alam semesta.
 

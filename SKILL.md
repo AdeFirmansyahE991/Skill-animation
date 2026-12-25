@@ -3,7 +3,7 @@ name: animation-nusantara-omni
 description: Plan, direct, build, edit, and quality-check original animated videos, motion graphics, explainers, shorts, code films, character stories, map journalism, talking-head edits, and multi-engine MP4 projects in Indonesian or other languages. Use when the user asks for animation/video production or a cinematic web animation; not for plain video trimming or conversion.
 metadata:
   short-description: "Complete animation and motion-video direction across styles and engines"
-  version: "2.0.1"
+  version: "2.1.1"
 ---
 
 # Animation Nusantara Omni
@@ -45,7 +45,9 @@ ADE look on every project.
   storyboard, captions, audio cues, editable timeline, then render.
 - **Browser motion / promo / opener / kinetic type:** single playable HTML or
   Canvas/SVG/WebGL scene with a moving world, motivated camera, deterministic time,
-  and a style brief. Use the anti-slide checks in `references/quality-gates.md`.
+  and a style brief. Prefer the included starter map in `references/upstream-assets.md`
+  when it matches the deliverable, then use the anti-slide checks in
+  `references/quality-gates.md`.
 - **Cartoon character stage:** use a living stage, layered acting, body mechanics,
   camera follow, object wipes, and expressive sound. Do not make one still card per
   sentence.
@@ -193,6 +195,7 @@ monetization, or platform algorithm results.
 
 ## Supporting references
 
+- `references/upstream-assets.md` — included Bang Motion starter assets and safe usage map.
 - `references/mode-selection.md` — route selection and fallback matrix.
 - `references/styles.md` — broad style catalog and style-brief fields.
 - `references/production-schema.md` — JSON, SRT, and timeline contracts.
