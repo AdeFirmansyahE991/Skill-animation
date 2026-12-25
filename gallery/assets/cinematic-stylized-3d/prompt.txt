@@ -1,0 +1,6 @@
+Style: Cinematic stylized 3D
+Use case: original animation or motion video
+Visual direction: Set berdimensi, cahaya terarah, depth of field, dan tokoh orisinal ekspresif.
+Palette: #09152E, #4D7CFE, #F8C15B
+Example output: Trailer 30 detik tentang lahirnya sebuah bintang dengan kamera menembus nebula.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

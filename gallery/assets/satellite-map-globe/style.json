@@ -1,0 +1,13 @@
+{
+  "style": "Satellite map / globe",
+  "slug": "satellite-map-globe",
+  "group": "Documentary & data",
+  "visual_description": "Satu peta atau globe kontinu, rute bergerak, pin, dan region highlight yang sinkron.",
+  "example_output": "Perjalanan komoditas dari pelabuhan Nusantara ke tujuan dunia.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

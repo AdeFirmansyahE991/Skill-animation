@@ -1,0 +1,6 @@
+Style: Ukiyo-e inspired
+Use case: original animation or motion video
+Visual direction: Bidang datar, kontur tegas, pola ombak, dan palet cetak yang terkontrol.
+Palette: #F4E3C1, #174A5B, #C94C4C
+Example output: Perjalanan kapal tradisional melewati ombak dan pelabuhan dalam gaya poster cetak.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

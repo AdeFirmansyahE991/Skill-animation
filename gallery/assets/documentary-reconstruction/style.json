@@ -1,0 +1,13 @@
+{
+  "style": "Documentary reconstruction",
+  "slug": "documentary-reconstruction",
+  "group": "Documentary & data",
+  "visual_description": "Rekonstruksi yang tertahan, peta, tokoh reenactment, dan label jelas antara fakta/ilustrasi.",
+  "example_output": "Kronologi pelabuhan lama dengan adegan rekonstruksi yang diberi label visual.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

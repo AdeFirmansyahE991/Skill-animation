@@ -1,0 +1,13 @@
+{
+  "style": "Hybrid collage",
+  "slug": "hybrid-collage",
+  "group": "Product & brand",
+  "visual_description": "Cutout, tipografi hidup, objek ilustrasi, dan lapisan kedalaman dalam satu dunia campuran.",
+  "example_output": "Kampanye lingkungan yang menggabungkan ilustrasi hutan, data, dan foto relawan.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

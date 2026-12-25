@@ -1,0 +1,13 @@
+{
+  "style": "White catalog",
+  "slug": "white-catalog",
+  "group": "Product & brand",
+  "visual_description": "Grid putih, cutout produk, bayangan halus, dan label ringkas bergaya katalog.",
+  "example_output": "Video katalog kursi: detail material muncul saat kamera berputar pelan.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

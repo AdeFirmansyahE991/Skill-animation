@@ -1,0 +1,6 @@
+Style: Miniature diorama
+Use case: original animation or motion video
+Visual direction: Skala tabletop, prop praktis, tekstur taktil, dan kamera dangkal untuk proses sehari-hari.
+Palette: #DDE7C7, #7C5E3C, #2563EB
+Example output: Cara kerja bendungan dibuat seperti maket mini yang dibongkar kamera.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

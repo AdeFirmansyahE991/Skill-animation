@@ -1,0 +1,6 @@
+Style: Documentary reconstruction
+Use case: original animation or motion video
+Visual direction: Rekonstruksi yang tertahan, peta, tokoh reenactment, dan label jelas antara fakta/ilustrasi.
+Palette: #1C1917, #D6D3D1, #C2410C
+Example output: Kronologi pelabuhan lama dengan adegan rekonstruksi yang diberi label visual.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

@@ -1,0 +1,13 @@
+{
+  "style": "Flat vector product",
+  "slug": "flat-vector-product",
+  "group": "Product & brand",
+  "visual_description": "UI dan objek flat dengan warna brand, respons klik, dan kamera yang mengikuti interaksi.",
+  "example_output": "Demo aplikasi kasir: produk dirakit, dipilih, lalu total belanja berubah.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

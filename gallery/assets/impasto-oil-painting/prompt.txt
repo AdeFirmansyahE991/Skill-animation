@@ -1,0 +1,6 @@
+Style: Impasto oil painting
+Use case: original animation or motion video
+Visual direction: Tekstur cat tebal, bekas kuas terlihat, warna kaya, dan drift kamera reflektif.
+Palette: #16213E, #ECA72C, #A23E48
+Example output: Biografi pelukis dengan potret yang terbentuk dari sapuan cat bergerak.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

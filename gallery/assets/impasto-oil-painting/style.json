@@ -1,0 +1,13 @@
+{
+  "style": "Impasto oil painting",
+  "slug": "impasto-oil-painting",
+  "group": "Painterly & print",
+  "visual_description": "Tekstur cat tebal, bekas kuas terlihat, warna kaya, dan drift kamera reflektif.",
+  "example_output": "Biografi pelukis dengan potret yang terbentuk dari sapuan cat bergerak.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

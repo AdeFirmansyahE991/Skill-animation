@@ -1,0 +1,13 @@
+{
+  "style": "Kinetic typography",
+  "slug": "kinetic-typography",
+  "group": "Explainer & motion",
+  "visual_description": "Kata menjadi objek utama; ukuran, ritme, dan perpindahan huruf mengikuti audio.",
+  "example_output": "Manifesto 15 detik untuk kampanye membaca dengan kata-kata yang bertumbuh.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

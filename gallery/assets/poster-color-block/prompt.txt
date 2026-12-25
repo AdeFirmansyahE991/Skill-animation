@@ -1,0 +1,6 @@
+Style: Poster color-block
+Use case: original animation or motion video
+Visual direction: Blok warna tegas, teks besar, dan pukulan ritmis seperti poster bergerak.
+Palette: #FDE047, #EA580C, #1D4ED8
+Example output: Promo festival: tanggal dan nama acara masuk sebagai blok yang saling menabrak.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

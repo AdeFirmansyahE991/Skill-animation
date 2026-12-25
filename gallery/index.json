@@ -1,0 +1,327 @@
+[
+  {
+    "slug": "cinematic-stylized-3d",
+    "name": "Cinematic stylized 3D",
+    "group": "Story & character",
+    "description": "Set berdimensi, cahaya terarah, depth of field, dan tokoh orisinal ekspresif.",
+    "example": "Trailer 30 detik tentang lahirnya sebuah bintang dengan kamera menembus nebula.",
+    "palette": [
+      "#09152E",
+      "#4D7CFE",
+      "#F8C15B"
+    ],
+    "motif": "orbital"
+  },
+  {
+    "slug": "toy-block-3d",
+    "name": "Toy/block 3D",
+    "group": "Story & character",
+    "description": "Geometri sederhana, material mainan, proporsi mudah dibaca, dan staging ceria.",
+    "example": "Explainer anak: bagaimana roket membawa satelit mengelilingi Bumi.",
+    "palette": [
+      "#164E63",
+      "#84CC16",
+      "#F97316"
+    ],
+    "motif": "blocks"
+  },
+  {
+    "slug": "flat-ink-2d",
+    "name": "Flat ink 2D",
+    "group": "Story & character",
+    "description": "Bidang warna bersih, garis gambar tangan, dan latar ilustratif dengan kamera halus.",
+    "example": "Sejarah singkat jalur rempah dengan tokoh pemandu dan peta hidup.",
+    "palette": [
+      "#F6E7C1",
+      "#111827",
+      "#D94F4F"
+    ],
+    "motif": "ink"
+  },
+  {
+    "slug": "cutout-paper-theatre",
+    "name": "Cutout/paper theatre",
+    "group": "Story & character",
+    "description": "Lapisan kertas bertekstur, tokoh artikulasi, bayangan lembut, dan multiplane camera.",
+    "example": "Legenda sungai disampaikan sebagai panggung kertas yang membuka lapisan demi lapisan.",
+    "palette": [
+      "#153243",
+      "#D9B44A",
+      "#EE6C4D"
+    ],
+    "motif": "paper"
+  },
+  {
+    "slug": "watercolor-storybook",
+    "name": "Watercolor storybook",
+    "group": "Story & character",
+    "description": "Sapuan cat transparan, tepi bertekstur, dan gerakan karakter yang lembut.",
+    "example": "Cerita anak tentang kunang-kunang yang mencari cahaya di hutan malam.",
+    "palette": [
+      "#7AA7C7",
+      "#F3D6A4",
+      "#6B8E73"
+    ],
+    "motif": "wash"
+  },
+  {
+    "slug": "impasto-oil-painting",
+    "name": "Impasto oil painting",
+    "group": "Painterly & print",
+    "description": "Tekstur cat tebal, bekas kuas terlihat, warna kaya, dan drift kamera reflektif.",
+    "example": "Biografi pelukis dengan potret yang terbentuk dari sapuan cat bergerak.",
+    "palette": [
+      "#16213E",
+      "#ECA72C",
+      "#A23E48"
+    ],
+    "motif": "impasto"
+  },
+  {
+    "slug": "ukiyo-e-inspired",
+    "name": "Ukiyo-e inspired",
+    "group": "Painterly & print",
+    "description": "Bidang datar, kontur tegas, pola ombak, dan palet cetak yang terkontrol.",
+    "example": "Perjalanan kapal tradisional melewati ombak dan pelabuhan dalam gaya poster cetak.",
+    "palette": [
+      "#F4E3C1",
+      "#174A5B",
+      "#C94C4C"
+    ],
+    "motif": "ukiyo"
+  },
+  {
+    "slug": "comic-cel-shaded",
+    "name": "Comic/cel-shaded",
+    "group": "Painterly & print",
+    "description": "Outline grafis, shadow block, pose impact, panel, dan transisi komik yang terarah.",
+    "example": "Video sains: benturan asteroid dijelaskan lewat pose dramatis dan panel dinamis.",
+    "palette": [
+      "#101827",
+      "#FACC15",
+      "#EF4444"
+    ],
+    "motif": "comic"
+  },
+  {
+    "slug": "cartoon-stage",
+    "name": "Cartoon stage",
+    "group": "Story & character",
+    "description": "Satu panggung hidup per adegan dengan akting tubuh, kamera mengikuti, dan SFX kartun.",
+    "example": "Dua tokoh memasak sambil bereaksi terhadap panci yang bergerak sendiri.",
+    "palette": [
+      "#FFF2D5",
+      "#F97316",
+      "#2563EB"
+    ],
+    "motif": "stage"
+  },
+  {
+    "slug": "rubber-elastic-2d",
+    "name": "Rubber/elastic 2D",
+    "group": "Story & character",
+    "description": "Squash-and-stretch, delayed limbs, mata ekspresif, dan gerak pegas untuk komedi.",
+    "example": "Short 20 detik tentang karakter yang terlambat mengejar bus.",
+    "palette": [
+      "#F9FAFB",
+      "#111827",
+      "#F43F5E"
+    ],
+    "motif": "elastic"
+  },
+  {
+    "slug": "stickman-explainer",
+    "name": "Stickman explainer",
+    "group": "Explainer & motion",
+    "description": "Siluet sederhana, gesture kuat, diagram jelas, dan ritme cepat untuk konsep rumit.",
+    "example": "Cara kerja panel surya dijelaskan dengan satu tokoh dan diagram arus listrik.",
+    "palette": [
+      "#F8FAFC",
+      "#0F172A",
+      "#22C55E"
+    ],
+    "motif": "stickman"
+  },
+  {
+    "slug": "kinetic-typography",
+    "name": "Kinetic typography",
+    "group": "Explainer & motion",
+    "description": "Kata menjadi objek utama; ukuran, ritme, dan perpindahan huruf mengikuti audio.",
+    "example": "Manifesto 15 detik untuk kampanye membaca dengan kata-kata yang bertumbuh.",
+    "palette": [
+      "#1E1B4B",
+      "#E879F9",
+      "#22D3EE"
+    ],
+    "motif": "type"
+  },
+  {
+    "slug": "grainy-gradient",
+    "name": "Grainy gradient",
+    "group": "Explainer & motion",
+    "description": "Gradient berlapis, grain hidup, bentuk bercahaya, dan kamera yang menyusuri kedalaman.",
+    "example": "Opener teknologi dengan satu orb bercahaya yang membuka brand world.",
+    "palette": [
+      "#1E1B4B",
+      "#EC4899",
+      "#F59E0B"
+    ],
+    "motif": "grain"
+  },
+  {
+    "slug": "poster-color-block",
+    "name": "Poster color-block",
+    "group": "Explainer & motion",
+    "description": "Blok warna tegas, teks besar, dan pukulan ritmis seperti poster bergerak.",
+    "example": "Promo festival: tanggal dan nama acara masuk sebagai blok yang saling menabrak.",
+    "palette": [
+      "#FDE047",
+      "#EA580C",
+      "#1D4ED8"
+    ],
+    "motif": "poster"
+  },
+  {
+    "slug": "flat-vector-product",
+    "name": "Flat vector product",
+    "group": "Product & brand",
+    "description": "UI dan objek flat dengan warna brand, respons klik, dan kamera yang mengikuti interaksi.",
+    "example": "Demo aplikasi kasir: produk dirakit, dipilih, lalu total belanja berubah.",
+    "palette": [
+      "#F8FAFC",
+      "#2563EB",
+      "#14B8A6"
+    ],
+    "motif": "ui"
+  },
+  {
+    "slug": "white-catalog",
+    "name": "White catalog",
+    "group": "Product & brand",
+    "description": "Grid putih, cutout produk, bayangan halus, dan label ringkas bergaya katalog.",
+    "example": "Video katalog kursi: detail material muncul saat kamera berputar pelan.",
+    "palette": [
+      "#FFFFFF",
+      "#E2E8F0",
+      "#0F172A"
+    ],
+    "motif": "catalog"
+  },
+  {
+    "slug": "collage-photo-pop",
+    "name": "Collage/photo pop",
+    "group": "Product & brand",
+    "description": "Cutout foto, sticker, paper depth, dan warna pop yang berubah karena aksi terlihat.",
+    "example": "Kampanye wisata kota dengan foto tempat yang melompat menjadi kolase.",
+    "palette": [
+      "#FCE7F3",
+      "#7C3AED",
+      "#F97316"
+    ],
+    "motif": "collage"
+  },
+  {
+    "slug": "vintage-sketch",
+    "name": "Vintage sketch",
+    "group": "Documentary & data",
+    "description": "Kertas sepia, garis arsir, serif klasik, dan catatan rust untuk sejarah atau biografi.",
+    "example": "Kisah pembangunan stasiun lama dengan sketsa bangunan yang digambar ulang.",
+    "palette": [
+      "#F2E8CF",
+      "#7C5C3B",
+      "#9A3412"
+    ],
+    "motif": "sketch"
+  },
+  {
+    "slug": "visual-journalism",
+    "name": "Visual journalism",
+    "group": "Documentary & data",
+    "description": "Foto/bukti, source tag, garis highlighter, dan anotasi yang jelas untuk konteks publik.",
+    "example": "Explainer banjir kota dengan peta, foto sumber, garis rute, dan label data.",
+    "palette": [
+      "#0B0F14",
+      "#F4F4F5",
+      "#FACC15"
+    ],
+    "motif": "journalism"
+  },
+  {
+    "slug": "satellite-map-globe",
+    "name": "Satellite map / globe",
+    "group": "Documentary & data",
+    "description": "Satu peta atau globe kontinu, rute bergerak, pin, dan region highlight yang sinkron.",
+    "example": "Perjalanan komoditas dari pelabuhan Nusantara ke tujuan dunia.",
+    "palette": [
+      "#061A2E",
+      "#22D3EE",
+      "#F59E0B"
+    ],
+    "motif": "globe"
+  },
+  {
+    "slug": "miniature-diorama",
+    "name": "Miniature diorama",
+    "group": "Documentary & data",
+    "description": "Skala tabletop, prop praktis, tekstur taktil, dan kamera dangkal untuk proses sehari-hari.",
+    "example": "Cara kerja bendungan dibuat seperti maket mini yang dibongkar kamera.",
+    "palette": [
+      "#DDE7C7",
+      "#7C5E3C",
+      "#2563EB"
+    ],
+    "motif": "diorama"
+  },
+  {
+    "slug": "neon-line-hud",
+    "name": "Neon line / HUD",
+    "group": "Documentary & data",
+    "description": "Jalur neon, data terukur, gauge, dan kontras gelap untuk sistem atau teknologi.",
+    "example": "Dashboard visualisasi satelit dengan radar, orbit, dan indikator telemetri.",
+    "palette": [
+      "#020617",
+      "#22D3EE",
+      "#F472B6"
+    ],
+    "motif": "hud"
+  },
+  {
+    "slug": "clay-soft-toy",
+    "name": "Clay / soft toy",
+    "group": "Story & character",
+    "description": "Material bulat, bayangan lembut, bounce taktil, dan ekspresi yang ramah keluarga.",
+    "example": "Tokoh tanah liat menjelaskan daur air sambil memindahkan awan kecil.",
+    "palette": [
+      "#FFF7ED",
+      "#FB7185",
+      "#38BDF8"
+    ],
+    "motif": "clay"
+  },
+  {
+    "slug": "documentary-reconstruction",
+    "name": "Documentary reconstruction",
+    "group": "Documentary & data",
+    "description": "Rekonstruksi yang tertahan, peta, tokoh reenactment, dan label jelas antara fakta/ilustrasi.",
+    "example": "Kronologi pelabuhan lama dengan adegan rekonstruksi yang diberi label visual.",
+    "palette": [
+      "#1C1917",
+      "#D6D3D1",
+      "#C2410C"
+    ],
+    "motif": "documentary"
+  },
+  {
+    "slug": "hybrid-collage",
+    "name": "Hybrid collage",
+    "group": "Product & brand",
+    "description": "Cutout, tipografi hidup, objek ilustrasi, dan lapisan kedalaman dalam satu dunia campuran.",
+    "example": "Kampanye lingkungan yang menggabungkan ilustrasi hutan, data, dan foto relawan.",
+    "palette": [
+      "#ECFCCB",
+      "#166534",
+      "#F97316"
+    ],
+    "motif": "hybrid"
+  }
+]

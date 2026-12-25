@@ -1,0 +1,6 @@
+Style: Watercolor storybook
+Use case: original animation or motion video
+Visual direction: Sapuan cat transparan, tepi bertekstur, dan gerakan karakter yang lembut.
+Palette: #7AA7C7, #F3D6A4, #6B8E73
+Example output: Cerita anak tentang kunang-kunang yang mencari cahaya di hutan malam.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

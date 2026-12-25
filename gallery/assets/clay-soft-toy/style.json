@@ -1,0 +1,13 @@
+{
+  "style": "Clay / soft toy",
+  "slug": "clay-soft-toy",
+  "group": "Story & character",
+  "visual_description": "Material bulat, bayangan lembut, bounce taktil, dan ekspresi yang ramah keluarga.",
+  "example_output": "Tokoh tanah liat menjelaskan daur air sambil memindahkan awan kecil.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

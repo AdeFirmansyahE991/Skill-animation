@@ -1,0 +1,13 @@
+{
+  "style": "Flat ink 2D",
+  "slug": "flat-ink-2d",
+  "group": "Story & character",
+  "visual_description": "Bidang warna bersih, garis gambar tangan, dan latar ilustratif dengan kamera halus.",
+  "example_output": "Sejarah singkat jalur rempah dengan tokoh pemandu dan peta hidup.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

@@ -1,0 +1,6 @@
+Style: Neon line / HUD
+Use case: original animation or motion video
+Visual direction: Jalur neon, data terukur, gauge, dan kontras gelap untuk sistem atau teknologi.
+Palette: #020617, #22D3EE, #F472B6
+Example output: Dashboard visualisasi satelit dengan radar, orbit, dan indikator telemetri.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

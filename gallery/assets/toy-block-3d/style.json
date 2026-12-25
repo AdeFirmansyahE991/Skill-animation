@@ -1,0 +1,13 @@
+{
+  "style": "Toy/block 3D",
+  "slug": "toy-block-3d",
+  "group": "Story & character",
+  "visual_description": "Geometri sederhana, material mainan, proporsi mudah dibaca, dan staging ceria.",
+  "example_output": "Explainer anak: bagaimana roket membawa satelit mengelilingi Bumi.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

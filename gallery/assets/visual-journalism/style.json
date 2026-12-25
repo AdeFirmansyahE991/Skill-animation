@@ -1,0 +1,13 @@
+{
+  "style": "Visual journalism",
+  "slug": "visual-journalism",
+  "group": "Documentary & data",
+  "visual_description": "Foto/bukti, source tag, garis highlighter, dan anotasi yang jelas untuk konteks publik.",
+  "example_output": "Explainer banjir kota dengan peta, foto sumber, garis rute, dan label data.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

@@ -1,0 +1,6 @@
+Style: Collage/photo pop
+Use case: original animation or motion video
+Visual direction: Cutout foto, sticker, paper depth, dan warna pop yang berubah karena aksi terlihat.
+Palette: #FCE7F3, #7C3AED, #F97316
+Example output: Kampanye wisata kota dengan foto tempat yang melompat menjadi kolase.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

@@ -1,0 +1,13 @@
+{
+  "style": "Cinematic stylized 3D",
+  "slug": "cinematic-stylized-3d",
+  "group": "Story & character",
+  "visual_description": "Set berdimensi, cahaya terarah, depth of field, dan tokoh orisinal ekspresif.",
+  "example_output": "Trailer 30 detik tentang lahirnya sebuah bintang dengan kamera menembus nebula.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

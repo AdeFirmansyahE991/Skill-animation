@@ -1,0 +1,6 @@
+Style: Grainy gradient
+Use case: original animation or motion video
+Visual direction: Gradient berlapis, grain hidup, bentuk bercahaya, dan kamera yang menyusuri kedalaman.
+Palette: #1E1B4B, #EC4899, #F59E0B
+Example output: Opener teknologi dengan satu orb bercahaya yang membuka brand world.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

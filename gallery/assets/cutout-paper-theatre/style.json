@@ -1,0 +1,13 @@
+{
+  "style": "Cutout/paper theatre",
+  "slug": "cutout-paper-theatre",
+  "group": "Story & character",
+  "visual_description": "Lapisan kertas bertekstur, tokoh artikulasi, bayangan lembut, dan multiplane camera.",
+  "example_output": "Legenda sungai disampaikan sebagai panggung kertas yang membuka lapisan demi lapisan.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

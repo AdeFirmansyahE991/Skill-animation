@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="Flat vector product style gallery card">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+<rect width="720" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="720" height="405" fill="#000" opacity=".12"/>
+<rect x="115" y="80" width="490" height="230" rx="18" fill="#FFFFFF" stroke="#F8FAFC" stroke-width="6"/><rect x="145" y="115" width="100" height="135" rx="10" fill="#14B8A6"/><rect x="270" y="115" width="300" height="25" rx="10" fill="#2563EB"/><rect x="270" y="160" width="220" height="18" rx="9" fill="#CBD5E1"/><rect x="270" y="200" width="150" height="45" rx="12" fill="#14B8A6"/>
+<rect x="0" y="330" width="720" height="75" fill="#000" opacity=".72"/>
+<text x="28" y="360" fill="#FFFFFF" font-size="25" font-family="Arial, sans-serif" font-weight="700">Flat vector product</text>
+<text x="28" y="386" fill="#D6E4FF" font-size="15" font-family="Arial, sans-serif" letter-spacing="1">PRODUCT &AMP; BRAND</text>
+</svg>

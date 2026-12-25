@@ -1,0 +1,13 @@
+{
+  "style": "Collage/photo pop",
+  "slug": "collage-photo-pop",
+  "group": "Product & brand",
+  "visual_description": "Cutout foto, sticker, paper depth, dan warna pop yang berubah karena aksi terlihat.",
+  "example_output": "Kampanye wisata kota dengan foto tempat yang melompat menjadi kolase.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

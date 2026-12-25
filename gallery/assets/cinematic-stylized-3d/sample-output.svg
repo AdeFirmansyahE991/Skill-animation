@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="Cinematic stylized 3D style gallery card">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09152E"/><stop offset="1" stop-color="#4D7CFE"/></linearGradient></defs>
+<rect width="720" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="720" height="405" fill="#000" opacity=".12"/>
+<circle cx="360" cy="188" r="88" fill="none" stroke="#4D7CFE" stroke-width="3" opacity=".7"/><circle cx="360" cy="188" r="42" fill="#F8C15B"/><circle cx="360" cy="188" r="14" fill="#FFF7D6"/><path d="M110 270 Q360 30 610 270" fill="none" stroke="#4D7CFE" stroke-width="2" opacity=".45"/>
+<rect x="0" y="330" width="720" height="75" fill="#000" opacity=".72"/>
+<text x="28" y="360" fill="#FFFFFF" font-size="25" font-family="Arial, sans-serif" font-weight="700">Cinematic stylized 3D</text>
+<text x="28" y="386" fill="#D6E4FF" font-size="15" font-family="Arial, sans-serif" letter-spacing="1">STORY &AMP; CHARACTER</text>
+</svg>

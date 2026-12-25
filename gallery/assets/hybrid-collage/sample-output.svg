@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="Hybrid collage style gallery card">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ECFCCB"/><stop offset="1" stop-color="#166534"/></linearGradient></defs>
+<rect width="720" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="720" height="405" fill="#000" opacity=".12"/>
+<path d="M105 275 L190 120 L305 235 L420 95 L615 270" fill="none" stroke="#166534" stroke-width="24"/><circle cx="230" cy="145" r="40" fill="#F97316"/><rect x="420" y="190" width="125" height="70" rx="14" fill="#FFFFFF" opacity=".75"/>
+<rect x="0" y="330" width="720" height="75" fill="#000" opacity=".72"/>
+<text x="28" y="360" fill="#FFFFFF" font-size="25" font-family="Arial, sans-serif" font-weight="700">Hybrid collage</text>
+<text x="28" y="386" fill="#D6E4FF" font-size="15" font-family="Arial, sans-serif" letter-spacing="1">PRODUCT &AMP; BRAND</text>
+</svg>

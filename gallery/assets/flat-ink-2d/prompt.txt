@@ -1,0 +1,6 @@
+Style: Flat ink 2D
+Use case: original animation or motion video
+Visual direction: Bidang warna bersih, garis gambar tangan, dan latar ilustratif dengan kamera halus.
+Palette: #F6E7C1, #111827, #D94F4F
+Example output: Sejarah singkat jalur rempah dengan tokoh pemandu dan peta hidup.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

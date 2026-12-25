@@ -1,0 +1,6 @@
+Style: Kinetic typography
+Use case: original animation or motion video
+Visual direction: Kata menjadi objek utama; ukuran, ritme, dan perpindahan huruf mengikuti audio.
+Palette: #1E1B4B, #E879F9, #22D3EE
+Example output: Manifesto 15 detik untuk kampanye membaca dengan kata-kata yang bertumbuh.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

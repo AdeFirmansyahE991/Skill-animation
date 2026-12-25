@@ -1,0 +1,6 @@
+Style: Flat vector product
+Use case: original animation or motion video
+Visual direction: UI dan objek flat dengan warna brand, respons klik, dan kamera yang mengikuti interaksi.
+Palette: #F8FAFC, #2563EB, #14B8A6
+Example output: Demo aplikasi kasir: produk dirakit, dipilih, lalu total belanja berubah.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

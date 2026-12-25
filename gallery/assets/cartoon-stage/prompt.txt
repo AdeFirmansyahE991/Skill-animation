@@ -1,0 +1,6 @@
+Style: Cartoon stage
+Use case: original animation or motion video
+Visual direction: Satu panggung hidup per adegan dengan akting tubuh, kamera mengikuti, dan SFX kartun.
+Palette: #FFF2D5, #F97316, #2563EB
+Example output: Dua tokoh memasak sambil bereaksi terhadap panci yang bergerak sendiri.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

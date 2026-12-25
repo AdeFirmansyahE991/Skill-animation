@@ -1,0 +1,13 @@
+{
+  "style": "Comic/cel-shaded",
+  "slug": "comic-cel-shaded",
+  "group": "Painterly & print",
+  "visual_description": "Outline grafis, shadow block, pose impact, panel, dan transisi komik yang terarah.",
+  "example_output": "Video sains: benturan asteroid dijelaskan lewat pose dramatis dan panel dinamis.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

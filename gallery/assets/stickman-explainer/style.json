@@ -1,0 +1,13 @@
+{
+  "style": "Stickman explainer",
+  "slug": "stickman-explainer",
+  "group": "Explainer & motion",
+  "visual_description": "Siluet sederhana, gesture kuat, diagram jelas, dan ritme cepat untuk konsep rumit.",
+  "example_output": "Cara kerja panel surya dijelaskan dengan satu tokoh dan diagram arus listrik.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

@@ -1,0 +1,6 @@
+Style: Satellite map / globe
+Use case: original animation or motion video
+Visual direction: Satu peta atau globe kontinu, rute bergerak, pin, dan region highlight yang sinkron.
+Palette: #061A2E, #22D3EE, #F59E0B
+Example output: Perjalanan komoditas dari pelabuhan Nusantara ke tujuan dunia.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

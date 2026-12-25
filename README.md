@@ -23,6 +23,34 @@ bergerak kontinu serta anti-PPT.
 - Validasi deterministik, anti-slideshow, kontinuitas karakter, safe margin, audio,
   dan metadata output.
 
+## Style Gallery
+
+Galeri visual lengkap berisi 25 style dengan nama, thumbnail, ciri visual, dan contoh
+output ada di [gallery/README.md](gallery/README.md). Asset galeri juga tersedia
+sebagai SVG individual di [gallery/styles](gallery/styles), data terstruktur di
+[gallery/index.json](gallery/index.json), serta cover visual di
+[gallery/gallery-cover-ai.png](gallery/gallery-cover-ai.png).
+Setiap style juga memiliki asset pack mandiri di [gallery/assets](gallery/assets)
+berisi `sample-output.svg`, `palette.json`, `prompt.txt`, dan `style.json`.
+
+Untuk membuat ulang atau menambah style:
+
+```bash
+python scripts/build_style_gallery.py
+```
+
+Setiap style dapat dipakai sebagai pilihan awal, lalu harus diterjemahkan menjadi
+style brief proyek: palet, permukaan, karakter, kamera, gerak latar, tipografi,
+audio, transisi, dan larangan. Thumbnail adalah referensi bahasa visual, bukan
+template yang harus disalin mentah.
+
+## Plugin ZIP
+
+Paket siap distribusi untuk GPT/Codex dan Claude tersedia di
+[Animation-Nusantara-Omni-v2.0.1.zip](Animation-Nusantara-Omni-v2.0.1.zip). Paket
+memuat manifest OpenAI, manifest Claude, skill root, skill portable di `skills/`,
+galeri, asset pack per style, planner, dan contoh proyek alam semesta.
+
 ## Pakai
 
 ```bash

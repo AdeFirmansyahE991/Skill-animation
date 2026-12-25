@@ -1,0 +1,13 @@
+{
+  "style": "Vintage sketch",
+  "slug": "vintage-sketch",
+  "group": "Documentary & data",
+  "visual_description": "Kertas sepia, garis arsir, serif klasik, dan catatan rust untuk sejarah atau biografi.",
+  "example_output": "Kisah pembangunan stasiun lama dengan sketsa bangunan yang digambar ulang.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

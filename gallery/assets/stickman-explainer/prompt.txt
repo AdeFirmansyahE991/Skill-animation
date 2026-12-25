@@ -1,0 +1,6 @@
+Style: Stickman explainer
+Use case: original animation or motion video
+Visual direction: Siluet sederhana, gesture kuat, diagram jelas, dan ritme cepat untuk konsep rumit.
+Palette: #F8FAFC, #0F172A, #22C55E
+Example output: Cara kerja panel surya dijelaskan dengan satu tokoh dan diagram arus listrik.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

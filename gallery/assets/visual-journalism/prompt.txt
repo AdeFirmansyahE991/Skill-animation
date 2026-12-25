@@ -1,0 +1,6 @@
+Style: Visual journalism
+Use case: original animation or motion video
+Visual direction: Foto/bukti, source tag, garis highlighter, dan anotasi yang jelas untuk konteks publik.
+Palette: #0B0F14, #F4F4F5, #FACC15
+Example output: Explainer banjir kota dengan peta, foto sumber, garis rute, dan label data.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

@@ -3,7 +3,7 @@ name: animation-nusantara-omni
 description: Plan, direct, build, edit, and quality-check original animated videos, motion graphics, explainers, shorts, code films, character stories, map journalism, talking-head edits, and multi-engine MP4 projects in Indonesian or other languages. Use when the user asks for animation/video production or a cinematic web animation; not for plain video trimming or conversion.
 metadata:
   short-description: "Complete animation and motion-video direction across styles and engines"
-  version: "2.0.0"
+  version: "2.0.1"
 ---
 
 # Animation Nusantara Omni
@@ -90,7 +90,9 @@ unclear media rights, or an irreversible external publication.
 
 ## Style direction
 
-Read `references/styles.md` before selecting a look. Offer three materially
+Read `gallery/README.md` and `gallery/index.json` together with `references/styles.md`
+before selecting a look. The gallery contains 25 named visual directions, lightweight
+SVG cards, per-style asset packs, and a concrete example output for each style. Offer three materially
 different directions when no style is named, recommend one for the audience and
 topic, and record the chosen style brief. A style brief includes palette and source,
 surface/line treatment, geometry, lighting, set density, character proportions,

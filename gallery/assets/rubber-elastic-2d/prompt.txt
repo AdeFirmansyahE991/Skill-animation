@@ -1,0 +1,6 @@
+Style: Rubber/elastic 2D
+Use case: original animation or motion video
+Visual direction: Squash-and-stretch, delayed limbs, mata ekspresif, dan gerak pegas untuk komedi.
+Palette: #F9FAFB, #111827, #F43F5E
+Example output: Short 20 detik tentang karakter yang terlambat mengejar bus.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

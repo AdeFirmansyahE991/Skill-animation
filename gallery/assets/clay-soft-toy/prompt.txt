@@ -1,0 +1,6 @@
+Style: Clay / soft toy
+Use case: original animation or motion video
+Visual direction: Material bulat, bayangan lembut, bounce taktil, dan ekspresi yang ramah keluarga.
+Palette: #FFF7ED, #FB7185, #38BDF8
+Example output: Tokoh tanah liat menjelaskan daur air sambil memindahkan awan kecil.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

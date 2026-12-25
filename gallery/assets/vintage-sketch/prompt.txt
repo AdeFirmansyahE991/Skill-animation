@@ -1,0 +1,6 @@
+Style: Vintage sketch
+Use case: original animation or motion video
+Visual direction: Kertas sepia, garis arsir, serif klasik, dan catatan rust untuk sejarah atau biografi.
+Palette: #F2E8CF, #7C5C3B, #9A3412
+Example output: Kisah pembangunan stasiun lama dengan sketsa bangunan yang digambar ulang.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

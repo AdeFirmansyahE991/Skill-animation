@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="Clay / soft toy style gallery card">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF7ED"/><stop offset="1" stop-color="#FB7185"/></linearGradient></defs>
+<rect width="720" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="720" height="405" fill="#000" opacity=".12"/>
+<circle cx="350" cy="165" r="78" fill="#38BDF8"/><circle cx="320" cy="155" r="7" fill="#7C2D12"/><circle cx="380" cy="155" r="7" fill="#7C2D12"/><path d="M325 190 Q350 215 375 190" fill="none" stroke="#7C2D12" stroke-width="8" stroke-linecap="round"/><path d="M280 250 Q350 215 420 250 L450 290 H250Z" fill="#FB7185"/>
+<rect x="0" y="330" width="720" height="75" fill="#000" opacity=".72"/>
+<text x="28" y="360" fill="#FFFFFF" font-size="25" font-family="Arial, sans-serif" font-weight="700">Clay / soft toy</text>
+<text x="28" y="386" fill="#D6E4FF" font-size="15" font-family="Arial, sans-serif" letter-spacing="1">STORY &AMP; CHARACTER</text>
+</svg>

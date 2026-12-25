@@ -1,0 +1,6 @@
+Style: White catalog
+Use case: original animation or motion video
+Visual direction: Grid putih, cutout produk, bayangan halus, dan label ringkas bergaya katalog.
+Palette: #FFFFFF, #E2E8F0, #0F172A
+Example output: Video katalog kursi: detail material muncul saat kamera berputar pelan.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

@@ -1,0 +1,6 @@
+Style: Comic/cel-shaded
+Use case: original animation or motion video
+Visual direction: Outline grafis, shadow block, pose impact, panel, dan transisi komik yang terarah.
+Palette: #101827, #FACC15, #EF4444
+Example output: Video sains: benturan asteroid dijelaskan lewat pose dramatis dan panel dinamis.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

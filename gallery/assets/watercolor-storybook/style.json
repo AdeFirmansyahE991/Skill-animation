@@ -1,0 +1,13 @@
+{
+  "style": "Watercolor storybook",
+  "slug": "watercolor-storybook",
+  "group": "Story & character",
+  "visual_description": "Sapuan cat transparan, tepi bertekstur, dan gerakan karakter yang lembut.",
+  "example_output": "Cerita anak tentang kunang-kunang yang mencari cahaya di hutan malam.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

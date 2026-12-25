@@ -1,0 +1,6 @@
+Style: Hybrid collage
+Use case: original animation or motion video
+Visual direction: Cutout, tipografi hidup, objek ilustrasi, dan lapisan kedalaman dalam satu dunia campuran.
+Palette: #ECFCCB, #166534, #F97316
+Example output: Kampanye lingkungan yang menggabungkan ilustrasi hutan, data, dan foto relawan.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

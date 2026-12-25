@@ -1,0 +1,6 @@
+Style: Cutout/paper theatre
+Use case: original animation or motion video
+Visual direction: Lapisan kertas bertekstur, tokoh artikulasi, bayangan lembut, dan multiplane camera.
+Palette: #153243, #D9B44A, #EE6C4D
+Example output: Legenda sungai disampaikan sebagai panggung kertas yang membuka lapisan demi lapisan.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

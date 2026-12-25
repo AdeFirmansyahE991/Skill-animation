@@ -1,0 +1,13 @@
+{
+  "style": "Rubber/elastic 2D",
+  "slug": "rubber-elastic-2d",
+  "group": "Story & character",
+  "visual_description": "Squash-and-stretch, delayed limbs, mata ekspresif, dan gerak pegas untuk komedi.",
+  "example_output": "Short 20 detik tentang karakter yang terlambat mengejar bus.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}

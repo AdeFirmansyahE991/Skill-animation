@@ -1,0 +1,6 @@
+Style: Toy/block 3D
+Use case: original animation or motion video
+Visual direction: Geometri sederhana, material mainan, proporsi mudah dibaca, dan staging ceria.
+Palette: #164E63, #84CC16, #F97316
+Example output: Explainer anak: bagaimana roket membawa satelit mengelilingi Bumi.
+Constraints: original characters and compositions; no living-artist imitation; no copied brand identity; readable captions; motivated camera; deterministic timeline where possible.

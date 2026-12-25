@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-label="Collage/photo pop style gallery card">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCE7F3"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+<rect width="720" height="405" fill="url(#bg)"/>
+<rect x="0" y="0" width="720" height="405" fill="#000" opacity=".12"/>
+<rect x="105" y="95" width="180" height="190" rx="12" fill="#7C3AED" transform="rotate(-8 195 190)"/><circle cx="420" cy="165" r="92" fill="#F97316"/><path d="M330 270 L470 100 L610 280Z" fill="#FBBF24" opacity=".8"/><circle cx="170" cy="145" r="38" fill="#FDE68A"/>
+<rect x="0" y="330" width="720" height="75" fill="#000" opacity=".72"/>
+<text x="28" y="360" fill="#FFFFFF" font-size="25" font-family="Arial, sans-serif" font-weight="700">Collage/photo pop</text>
+<text x="28" y="386" fill="#D6E4FF" font-size="15" font-family="Arial, sans-serif" letter-spacing="1">PRODUCT &AMP; BRAND</text>
+</svg>

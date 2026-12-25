@@ -1,0 +1,13 @@
+{
+  "style": "Ukiyo-e inspired",
+  "slug": "ukiyo-e-inspired",
+  "group": "Painterly & print",
+  "visual_description": "Bidang datar, kontur tegas, pola ombak, dan palet cetak yang terkontrol.",
+  "example_output": "Perjalanan kapal tradisional melewati ombak dan pelabuhan dalam gaya poster cetak.",
+  "assets": [
+    "sample-output.svg",
+    "palette.json",
+    "prompt.txt"
+  ],
+  "usage": "Use the sample as a visual direction only; create original production assets with the same visual language."
+}
